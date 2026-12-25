@@ -1,0 +1,44 @@
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: #17132d;
+  border-bottom: 1px solid #39305e;
+}
+
+nav h2 {
+  color: #a78bfa;
+}
+
+nav a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #e2e8f0;
+}
+
+.api-status {
+  background-color: #dcfce7;
+  color: #15803d;
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+main {
+  text-align: center;
+  padding: 100px 20px;
+  color: white;
+}
+
+main h1 {
+  color: #c4b5fd;
+  font-size: 36px;
+}
+
+main p {
+  color: #cbd5e1;
+  font-size: 18px;
+}
