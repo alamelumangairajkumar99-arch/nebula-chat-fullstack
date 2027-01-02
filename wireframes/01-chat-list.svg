@@ -1,0 +1,223 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="760" viewBox="0 0 1160 760" font-family="Arial, Helvetica, sans-serif">
+  <!-- Canvas Background -->
+  <rect x="0" y="0" width="1160" height="760" fill="#F7F7F7"/>
+
+  <!-- Document Title -->
+  <text x="40" y="42" font-size="22" font-weight="700" fill="#1F1F1F">Nebula Chat — Wireframe 1: Chat List (/chats)</text>
+  <text x="40" y="64" font-size="13" fill="#666666">Low-Fidelity Grayscale Wireframe  |  Flow 2 (ChatterBox)  |  List Page &amp; Desktop Two-Pane Shell  |  No API / Final Styling</text>
+  <line x1="40" y1="78" x2="1120" y2="78" stroke="#D4D4D4" stroke-width="1"/>
+
+  <!-- Desktop Browser Frame -->
+  <g id="desktop-browser-frame">
+    <rect x="40" y="98" width="800" height="560" rx="8" fill="#FFFFFF" stroke="#444444" stroke-width="2"/>
+    <!-- Browser Top Bar -->
+    <rect x="40" y="98" width="800" height="34" rx="8" fill="#EAEAEA" stroke="#444444" stroke-width="2"/>
+    <rect x="40" y="122" width="800" height="10" fill="#EAEAEA"/>
+    <line x1="40" y1="132" x2="840" y2="132" stroke="#444444" stroke-width="1.5"/>
+    <circle cx="60" cy="115" r="5" fill="#B8B8B8" stroke="#777777" stroke-width="1"/>
+    <circle cx="77" cy="115" r="5" fill="#B8B8B8" stroke="#777777" stroke-width="1"/>
+    <circle cx="94" cy="115" r="5" fill="#B8B8B8" stroke="#777777" stroke-width="1"/>
+    <rect x="120" y="106" width="520" height="18" rx="4" fill="#FFFFFF" stroke="#AAAAAA" stroke-width="1"/>
+    <text x="132" y="119" font-size="11" fill="#666666">http://localhost:5173/chats</text>
+    <text x="735" y="119" font-size="10" fill="#666666">Desktop View</text>
+
+    <!-- Left Sidebar: Chat List (w-80) -->
+    <g id="chat-list-sidebar">
+      <rect x="40" y="132" width="320" height="526" fill="#FFFFFF" stroke="#444444" stroke-width="1.5"/>
+
+      <!-- 1. Sidebar Header -->
+      <rect x="40" y="132" width="320" height="56" fill="#F2F2F2" stroke="#444444" stroke-width="1"/>
+      <rect x="54" y="148" width="24" height="24" rx="5" fill="#DCDCDC" stroke="#555555" stroke-width="1.5"/>
+      <text x="66" y="164" font-size="11" font-weight="700" fill="#333333" text-anchor="middle">N</text>
+      <text x="86" y="165" font-size="15" font-weight="700" fill="#222222">Nebula Chat</text>
+      <!-- API Status Badge Placeholder -->
+      <rect x="242" y="150" width="104" height="20" rx="10" fill="#FFFFFF" stroke="#777777" stroke-width="1"/>
+      <circle cx="254" cy="160" r="3.5" fill="#666666"/>
+      <text x="263" y="164" font-size="10" fill="#444444">API Connected</text>
+
+      <!-- Callout 1 -->
+      <circle cx="34" cy="160" r="10" fill="#333333"/>
+      <text x="34" y="164" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+
+      <!-- 2. Search Input & 3. New Chat Button -->
+      <rect x="54" y="200" width="206" height="34" rx="6" fill="#FAFAFA" stroke="#777777" stroke-width="1.2"/>
+      <!-- Magnifying Glass Icon -->
+      <circle cx="71" cy="216" r="5" fill="none" stroke="#666666" stroke-width="1.4"/>
+      <line x1="75" y1="220" x2="79" y2="224" stroke="#666666" stroke-width="1.4"/>
+      <text x="86" y="221" font-size="11" fill="#777777">Search chats or messages...</text>
+
+      <!-- New Chat Button -->
+      <rect x="268" y="200" width="78" height="34" rx="6" fill="#E0E0E0" stroke="#444444" stroke-width="1.4"/>
+      <text x="307" y="221" font-size="11" font-weight="700" fill="#222222" text-anchor="middle">+ New Chat</text>
+
+      <!-- Callout 2 & 3 -->
+      <circle cx="34" cy="217" r="10" fill="#333333"/>
+      <text x="34" y="221" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+
+      <line x1="40" y1="246" x2="360" y2="246" stroke="#DCDCDC" stroke-width="1"/>
+      <text x="54" y="263" font-size="10" font-weight="700" fill="#777777">CONVERSATIONS (1-TO-1)</text>
+
+      <!-- 4. Conversation Rows -->
+      <!-- Row 1: Active / Selected (Bot) -->
+      <g id="chat-row-1">
+        <rect x="48" y="272" width="304" height="60" rx="6" fill="#E6E6E6" stroke="#444444" stroke-width="1.2"/>
+        <circle cx="76" cy="302" r="18" fill="#CCCCCC" stroke="#555555" stroke-width="1.2"/>
+        <text x="76" y="306" font-size="11" font-weight="700" fill="#333333" text-anchor="middle">NB</text>
+        <text x="102" y="294" font-size="13" font-weight="700" fill="#1F1F1F">NovaBot</text>
+        <rect x="160" y="283" width="32" height="14" rx="3" fill="#FFFFFF" stroke="#666666" stroke-width="1"/>
+        <text x="176" y="293" font-size="9" font-weight="700" fill="#444444" text-anchor="middle">BOT</text>
+        <text x="342" y="294" font-size="10" fill="#555555" text-anchor="end">10:42 AM</text>
+        <text x="102" y="314" font-size="11" fill="#555555">Sounds good! Tell me more...</text>
+      </g>
+
+      <!-- Row 2: Unread = 2 -->
+      <g id="chat-row-2">
+        <rect x="48" y="338" width="304" height="60" rx="6" fill="#FFFFFF" stroke="#DCDCDC" stroke-width="1"/>
+        <circle cx="76" cy="368" r="18" fill="#E4E4E4" stroke="#777777" stroke-width="1.2"/>
+        <text x="76" y="372" font-size="11" font-weight="700" fill="#444444" text-anchor="middle">AR</text>
+        <text x="102" y="360" font-size="13" font-weight="700" fill="#1F1F1F">Ananya Rao</text>
+        <text x="342" y="360" font-size="10" fill="#444444" text-anchor="end">10:15 AM</text>
+        <text x="102" y="380" font-size="11" fill="#666666">See you at the lab tomorrow?</text>
+        <!-- Unread Badge -->
+        <circle cx="332" cy="378" r="10" fill="#333333"/>
+        <text x="332" y="382" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+      </g>
+
+      <!-- Row 3: Bot, Unread = 5 -->
+      <g id="chat-row-3">
+        <rect x="48" y="404" width="304" height="60" rx="6" fill="#FFFFFF" stroke="#DCDCDC" stroke-width="1"/>
+        <circle cx="76" cy="434" r="18" fill="#E4E4E4" stroke="#777777" stroke-width="1.2"/>
+        <text x="76" y="438" font-size="11" font-weight="700" fill="#444444" text-anchor="middle">SB</text>
+        <text x="102" y="426" font-size="13" font-weight="700" fill="#1F1F1F">StudyBot</text>
+        <rect x="164" y="415" width="32" height="14" rx="3" fill="#FFFFFF" stroke="#666666" stroke-width="1"/>
+        <text x="180" y="425" font-size="9" font-weight="700" fill="#444444" text-anchor="middle">BOT</text>
+        <text x="342" y="426" font-size="10" fill="#444444" text-anchor="end">09:50 AM</text>
+        <text x="102" y="446" font-size="11" fill="#666666">Try checking Prisma schema...</text>
+        <circle cx="332" cy="444" r="10" fill="#333333"/>
+        <text x="332" y="448" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
+      </g>
+
+      <!-- Row 4: Read -->
+      <g id="chat-row-4">
+        <rect x="48" y="470" width="304" height="60" rx="6" fill="#FFFFFF" stroke="#DCDCDC" stroke-width="1"/>
+        <circle cx="76" cy="500" r="18" fill="#E4E4E4" stroke="#777777" stroke-width="1.2"/>
+        <text x="76" y="504" font-size="11" font-weight="700" fill="#444444" text-anchor="middle">KM</text>
+        <text x="102" y="492" font-size="13" font-weight="700" fill="#333333">Karthik M</text>
+        <text x="342" y="492" font-size="10" fill="#777777" text-anchor="end">Yesterday</text>
+        <text x="102" y="512" font-size="11" fill="#777777">Pushed the Week 2 plan.md</text>
+      </g>
+
+      <!-- Row 5: Bot, Read -->
+      <g id="chat-row-5">
+        <rect x="48" y="536" width="304" height="54" rx="6" fill="#FFFFFF" stroke="#DCDCDC" stroke-width="1"/>
+        <circle cx="76" cy="563" r="18" fill="#E4E4E4" stroke="#777777" stroke-width="1.2"/>
+        <text x="76" y="567" font-size="11" font-weight="700" fill="#444444" text-anchor="middle">EB</text>
+        <text x="102" y="556" font-size="13" font-weight="700" fill="#333333">EchoBot</text>
+        <rect x="158" y="545" width="32" height="14" rx="3" fill="#FFFFFF" stroke="#666666" stroke-width="1"/>
+        <text x="174" y="555" font-size="9" font-weight="700" fill="#444444" text-anchor="middle">BOT</text>
+        <text x="342" y="556" font-size="10" fill="#777777" text-anchor="end">Mon</text>
+        <text x="102" y="575" font-size="11" fill="#777777">Okay! Got your message.</text>
+      </g>
+
+      <!-- Callout 3 -->
+      <circle cx="34" cy="368" r="10" fill="#333333"/>
+      <text x="34" y="372" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+
+      <!-- 5. Profile Area (Pinned Bottom) -->
+      <g id="sidebar-profile-area">
+        <rect x="40" y="596" width="320" height="62" fill="#F2F2F2" stroke="#444444" stroke-width="1"/>
+        <circle cx="72" cy="627" r="18" fill="#D2D2D2" stroke="#555555" stroke-width="1.4"/>
+        <text x="72" y="631" font-size="11" font-weight="700" fill="#222222" text-anchor="middle">ME</text>
+        <text x="98" y="622" font-size="12" font-weight="700" fill="#222222">Your Name</text>
+        <text x="98" y="638" font-size="10" fill="#666666">Status: Building Nebula Chat</text>
+        <!-- Profile Button -->
+        <rect x="242" y="613" width="50" height="28" rx="5" fill="#FFFFFF" stroke="#666666" stroke-width="1"/>
+        <text x="267" y="631" font-size="10" fill="#333333" text-anchor="middle">Profile</text>
+        <!-- Logout Button -->
+        <rect x="298" y="613" width="50" height="28" rx="5" fill="#FFFFFF" stroke="#666666" stroke-width="1"/>
+        <text x="323" y="631" font-size="10" fill="#333333" text-anchor="middle">Logout</text>
+      </g>
+
+      <!-- Callout 4 -->
+      <circle cx="34" cy="627" r="10" fill="#333333"/>
+      <text x="34" y="631" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+    </g>
+
+    <!-- Right Pane: Placeholder (Empty State on /chats) -->
+    <g id="desktop-empty-chat-pane">
+      <rect x="360" y="132" width="480" height="526" fill="#FAFAFA"/>
+      <rect x="468" y="330" width="264" height="122" rx="10" fill="#FFFFFF" stroke="#B0B0B0" stroke-width="1.5" stroke-dasharray="6,4"/>
+      <rect x="576" y="352" width="48" height="34" rx="6" fill="#EAEAEA" stroke="#999999" stroke-width="1.2"/>
+      <line x1="586" y1="364" x2="614" y2="364" stroke="#999999" stroke-width="1.5"/>
+      <line x1="586" y1="372" x2="606" y2="372" stroke="#999999" stroke-width="1.5"/>
+      <text x="600" y="410" font-size="13" font-weight="700" fill="#555555" text-anchor="middle">Select a conversation</text>
+      <text x="600" y="430" font-size="11" fill="#888888" text-anchor="middle">Opens Chat Window (/chats/:id)</text>
+      <text x="600" y="446" font-size="10" fill="#999999" text-anchor="middle">See Wireframe 2: 02-chat-window.svg</text>
+
+      <!-- Callout 5 -->
+      <circle cx="468" cy="330" r="10" fill="#333333"/>
+      <text x="468" y="334" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
+    </g>
+  </g>
+
+  <!-- Right Column: Annotations -->
+  <g id="annotations-panel">
+    <rect x="866" y="98" width="254" height="560" rx="8" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="1.5"/>
+    <text x="884" y="126" font-size="13" font-weight="700" fill="#222222">Wireframe Annotations</text>
+    <line x1="884" y1="136" x2="1102" y2="136" stroke="#E0E0E0" stroke-width="1"/>
+
+    <!-- Note 1 -->
+    <circle cx="894" cy="162" r="9" fill="#333333"/>
+    <text x="894" y="166" font-size="9" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+    <text x="910" y="165" font-size="11" font-weight="700" fill="#222222">Header &amp; API Status</text>
+    <text x="910" y="180" font-size="10" fill="#666666">App logo, Nebula Chat title,</text>
+    <text x="910" y="194" font-size="10" fill="#666666">and /api/health status badge.</text>
+
+    <!-- Note 2 -->
+    <circle cx="894" cy="226" r="9" fill="#333333"/>
+    <text x="894" y="230" font-size="9" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+    <text x="910" y="229" font-size="11" font-weight="700" fill="#222222">Search + New Chat</text>
+    <text x="910" y="244" font-size="10" fill="#666666">Debounced ?q= search (max 100</text>
+    <text x="910" y="258" font-size="10" fill="#666666">chars; contact or message text).</text>
+    <text x="910" y="272" font-size="10" fill="#666666">+ New Chat opens modal dialog</text>
+    <text x="910" y="286" font-size="10" fill="#666666">listing other users (1-to-1 only).</text>
+
+    <!-- Note 3 -->
+    <circle cx="894" cy="318" r="9" fill="#333333"/>
+    <text x="894" y="322" font-size="9" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+    <text x="910" y="321" font-size="11" font-weight="700" fill="#222222">Conversation Rows</text>
+    <text x="910" y="336" font-size="10" fill="#666666">Avatar, name, BOT badge (isBot),</text>
+    <text x="910" y="350" font-size="10" fill="#666666">last message preview (truncated),</text>
+    <text x="910" y="364" font-size="10" fill="#666666">time, and unread badge (hidden</text>
+    <text x="910" y="378" font-size="10" fill="#666666">when 0; cleared on open).</text>
+    <text x="910" y="394" font-size="10" fill="#666666">Sorted by latest message first.</text>
+
+    <!-- Note 4 -->
+    <circle cx="894" cy="426" r="9" fill="#333333"/>
+    <text x="894" y="430" font-size="9" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+    <text x="910" y="429" font-size="11" font-weight="700" fill="#222222">Profile Area</text>
+    <text x="910" y="444" font-size="10" fill="#666666">Logged-in user avatar, display</text>
+    <text x="910" y="458" font-size="10" fill="#666666">name, status, link to /profile,</text>
+    <text x="910" y="472" font-size="10" fill="#666666">and Logout button (clears cookie).</text>
+
+    <!-- Note 5 -->
+    <circle cx="894" cy="504" r="9" fill="#333333"/>
+    <text x="894" y="508" font-size="9" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
+    <text x="910" y="507" font-size="11" font-weight="700" fill="#222222">Two-Pane Behavior</text>
+    <text x="910" y="522" font-size="10" fill="#666666">Desktop: Sidebar (w-80) + Chat</text>
+    <text x="910" y="536" font-size="10" fill="#666666">pane side by side (flex-1).</text>
+    <text x="910" y="550" font-size="10" fill="#666666">Mobile: Full-width list only;</text>
+    <text x="910" y="564" font-size="10" fill="#666666">tapping row opens Chat Window.</text>
+
+    <line x1="884" y1="582" x2="1102" y2="582" stroke="#E0E0E0" stroke-width="1"/>
+    <text x="884" y="602" font-size="10" font-weight="700" fill="#444444">UI States to Include (Wk 4 / 13)</text>
+    <text x="884" y="618" font-size="10" fill="#666666">- Loading skeleton rows</text>
+    <text x="884" y="632" font-size="10" fill="#666666">- Empty: "No conversations yet"</text>
+    <text x="884" y="646" font-size="10" fill="#666666">- Search empty: "No chats found"</text>
+  </g>
+
+  <!-- Bottom Notes Strip -->
+  <rect x="40" y="676" width="1080" height="58" rx="6" fill="#FFFFFF" stroke="#D4D4D4" stroke-width="1"/>
+  <text x="58" y="698" font-size="11" font-weight="700" fill="#333333">Week 2 Wireframe Notes:</text>
+  <text x="58" y="716" font-size="11" fill="#666666">• New Chat reuses existing 1-to-1 chat and blocks self-chats.  • Safe JSX highlighting for ?q= matches (no dangerouslySetInnerHTML).  • Unread badges use Message.readAt (MVP, Week 12).</text>
+</svg>
